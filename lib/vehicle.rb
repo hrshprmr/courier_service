@@ -1,4 +1,3 @@
-# frozen_string_literal: true
 class Vehicle
   attr_reader :id, :max_load, :speed
   attr_accessor :available_at

@@ -1,4 +1,3 @@
-# frozen_string_literal: true
 
 class Offer
   OfferRule = Struct.new(:code, :discount_pct, :min_weight, :max_weight, :min_distance, :max_distance)
@@ -13,7 +12,6 @@ class Offer
     RULES.map(&:code)
   end
 
-  # returns discount amount (not percent)
   def self.calculate_discount(code, weight, distance, delivery_cost)
     rule = RULES.find { |r| r.code == code }
     return 0.0 unless rule

@@ -1,4 +1,3 @@
-# frozen_string_literal: true
 require_relative "delivery_estimator"
 require_relative "shipment_planner"
 require_relative "vehicle"
