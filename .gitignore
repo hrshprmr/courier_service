@@ -1,0 +1,7 @@
+.bundle
+/vendor/
+*.gem
+*.log
+coverage/
+.DS_Store
+txt_input_*.txt
